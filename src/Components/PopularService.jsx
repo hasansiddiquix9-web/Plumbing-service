@@ -111,36 +111,36 @@ function PopularService() {
                                 <div className="p-5">
                                     <h3 className="text-xl-font-semibold text-bold">{services.service}</h3>
                                     <p className="text-grey-600 text-sm mt-2">{services.discription}</p>
-                                    <div className="flex justify-between item-center mt-5 "><span className="text-blue-600 font-bold text-lg"> {services.charges} </span>
-                                        <button className="bg-blue-600 text-white px-4 py-2 rounded lg hover:bg-blue-700 transition ">
 
-                                            <a
+                                    <button className=" mt-2 bg-blue-600 text-white px-4 py-2 rounded lg hover:bg-blue-700 transition ">
 
-                                                href="tel:+919557473284"
-                                                target="_blank"
+                                        <a
 
-
-                                            >
-
-                                                <FaPhone />
+                                            href="tel:+919557473284"
+                                            target="_blank"
 
 
+                                        >
 
-                                            </a>
-
-
-                                            Book Now</button>
+                                            <FaPhone />
 
 
 
+                                        </a>
 
 
-                                    </div>
+                                        Book Now</button>
+
+
+
+
 
                                 </div>
 
-
                             </div>
+
+
+
 
 
 
