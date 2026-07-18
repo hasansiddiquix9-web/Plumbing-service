@@ -61,14 +61,14 @@ mobile Button */}
                     {/* Mobile menu */}
                     {open && (
                         <div className=" text-white md:hidden flex flex-col item-center gap-4 py-4 ">
-                            <Link to="/" onClick={() => setOpen(false)}>Home </Link>
-                            <Link to="/Services" onClick={() => setOpen(false)}>services </Link>
+                            <Link to="/" onClick={() => setOpen(false)}>HOME </Link>
+                            <Link to="/Services" onClick={() => setOpen(false)}>SERVICE </Link>
 
-                            <Link to="/About" onClick={() => setOpen(false)}>About </Link>
+                            <Link to="/About" onClick={() => setOpen(false)}> ABOUT</Link>
 
-                            <Link to="/Pricing" onClick={() => setOpen(false)}>pricing </Link>
+                            <Link to="/Pricing" onClick={() => setOpen(false)}>PRICING</Link>
 
-                            <Link to="/Contact2" onClick={() => setOpen(false)}>Contact </Link>
+                            <Link to="/Contact2" onClick={() => setOpen(false)}>CONTACT</Link>
 
 
 

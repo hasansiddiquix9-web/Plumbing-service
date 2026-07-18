@@ -11,37 +11,15 @@ function About() {
 
     return (
         <>
-            <div className="min-h-screen bg-grey-100 p-5">
+            <div className="min-h-screen bg-gray-100 p-5">
                 <div className="max-w-6xl mx-auto bg-white rounded-xl overflow-hidden shadow">
                     {/* Title */
-                        <h3 className="text-center bg-grey-200 text-[] font-bold text-sm py-2">Main Worker</h3>}
+                        <h3 className="text-center bg-gray-200 text-5xl font-bold text-sm py-3">Main Worker</h3>}
                     {/* Navbar */}
-                    <nav className="bg-[] h-16 flex item-center justify-between px-6">
-                        <div className="font-bold text-white">
-                            PLUMBER
-
-                            Services
+                    <nav className="bg-white h-16 flex item-center justify-between px-6">
 
 
 
-
-                        </div>
-                        <div className="hidden md:flex gap-8 text-white text-sm">
-                            <a>Home</a>
-
-                            <a className="border-b-2 border-blue-400 pb-5"> Main Worker </a>
-                            <a>Pricing</a>
-                            <a>Contact</a>
-                        </div>
-                        <div className="flex gap-2">
-                            <img
-
-
-                                className="w-9 h-9 rounded-full border-2 border-white"
-
-                            />
-
-                        </div>
                     </nav>
 
                     <section className="flex flex-col md:flex-row gap-10 p-8">
@@ -59,12 +37,14 @@ function About() {
 
                         {/* Content */}
                         <div className="md:w-1/2 flex flex-col justify-center">
-                            <h1 className="text-3xl font-bold text-[]">
+                            <h1 className="text-3xl font-bold text-xl">
                                 ABOUT US
 
                             </h1>
                             <div className="w-12 h-1 bg-blue-600 my-4"></div>
                             <p className="text-grey-600 text-sm leading-6">
+                                <li>Full Name :  Shad Qurashi </li>
+                                <li>Number : +919557473284</li>
 
                                 We are a team of professional and experienced plumbers
                                 committed to providing top quality plumbing Services
@@ -95,7 +75,7 @@ function About() {
                                 we insure the safety and best experience
                             </p>
                         </div>
-                        <div className="text-grey-300 mt-5 md:mt-0 text-right">
+                        <div className="text-gray-300 mt-5 md:mt-0 text-right">
 
                             2026 plumber Service.
                             <br />

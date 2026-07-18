@@ -62,8 +62,8 @@ function PopularService() {
     return (
         <>
 
-            <section className="bg-grey-100 py-12">
-                <div className="  max-w-7xl mx-auto px-4 py-8  sm:px-6 lg:px-8">
+            <section className="bg-grey-100 py-14">
+                <div className="  max-w-7xl mx-auto px-4 py-10  sm:px-6 lg:px-8">
 
 
 
@@ -96,7 +96,7 @@ function PopularService() {
 
 
                     {/* service column */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6 ">
 
                         {services.map((services) => (
                             <div
@@ -106,11 +106,11 @@ function PopularService() {
                                 <img
                                     src={services.image}
 
-                                    className=" w-full h-52 object-cover "
+                                    className=" w-full h-150 object-cover  "
                                 />
                                 <div className="p-5">
-                                    <h3 className="text-xl-font-semibold text-bold">{services.service}</h3>
-                                    <p className="text-grey-600 text-sm mt-2">{services.discription}</p>
+                                    <h3 className="text-2xl font-semibold text-bold">{services.service}</h3>
+                                    <p className="text-gray-600 text-sm mt-2">{services.discription}</p>
 
                                     <button className=" mt-2 bg-blue-600 text-white px-4 py-2 rounded lg hover:bg-blue-700 transition ">
 

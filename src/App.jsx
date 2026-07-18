@@ -60,7 +60,7 @@ function App() {
 
 
 
-        <div className="  w-full lg:w-1/4">
+        <div className="w-full ">
           <Contact />
         </div>
       </div >
