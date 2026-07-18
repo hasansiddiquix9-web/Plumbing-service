@@ -31,18 +31,18 @@ const Navbar = () => {
                                 src={mainImage.imgUrl}
                                 alt={mainImage.alt}
                                 className="w-12 h-12 rounded-full object-cover " />
-                            <h1 className="text-2xl font-bold  ">Plumber <span className=" mt-4 text-white "> Service</span> </h1>
+                            <h1 className="text-2xl font-bold  "> Shad Plumber <span className=" mt-4 text-white "> Service</span> </h1>
 
                         </div>
 
                         {/* desktop menu  */}
                         <div className="  mt-4 text-white hidden md:flex item-center gap-8 font-medium ">
 
-                            <Link to="/"> Home </Link>
-                            <Link to="/Services"> service </Link>
-                            <Link to="/About "> About</Link>
-                            <Link to="/Pricing "> Pricing </Link>
-                            <Link to="/Contact2"> Contact </Link>
+                            <Link to="/"> HOME </Link>
+                            <Link to="/Services"> SERVICE </Link>
+                            <Link to="/About "> ABOUT</Link>
+                            <Link to="/Pricing "> PRICING </Link>
+                            <Link to="/Contact2"> CONTACT</Link>
 
 
 
